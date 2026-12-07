@@ -1,0 +1,103 @@
+My headlight is out. Which bulb do I take home?
+Identify the failed lamp, read the marking on its base, and compare it with the replacement box.
+pdf/01-How-to-buy-the-right-headlight-bulb.pdf
+
+Can I put E85 in this vehicle?
+Check your fuel door and owner’s manual to find which ethanol blends your vehicle can use.
+pdf/02-How-to-tell-whether-your-vehicle-can-use-E85.pdf
+
+Should I buy regular or premium gasoline?
+Read the octane requirement and choose the right button at the pump.
+pdf/03-How-to-choose-regular-midgrade-or-premium-gasoline.pdf
+
+Which engine oil do I pick off the shelf?
+Match the oil grade and manufacturer approval to the label on the bottle.
+pdf/04-How-to-choose-engine-oil-and-read-the-bottle.pdf
+
+Which oil filter replaces mine?
+Find the filter for your engine and check another brand’s replacement number.
+pdf/05-How-to-choose-an-oil-filter-and-judge-its-mileage-claim.pdf
+
+How do I pick the right spark plugs?
+Read the plug code for your engine and match every character on the box.
+pdf/06-How-to-buy-spark-plugs-for-the-engine-you-own.pdf
+
+Which brake pads suit the way I drive?
+Identify the correct axle and brake package, then compare pads for the driving you do.
+pdf/07-How-to-choose-brake-pads-for-the-driving-you-do.pdf
+
+Which brake fluid belongs in my car?
+Read the reservoir and manual, choose the specified fluid, and recognize when the brakes need inspection.
+pdf/08-How-to-choose-brake-fluid-and-recognize-when-to-get-an-inspection.pdf
+
+Which 12-volt battery should I bring home?
+Match the battery type, case size, starting rating, and terminal positions.
+pdf/09-How-to-choose-a-replacement-12-volt-battery.pdf
+
+Which exhaust sensor did the shop mean?
+Identify the sensor location and plug before ordering an oxygen or air/fuel sensor.
+pdf/10-How-to-order-the-correct-oxygen-or-air-fuel-sensor.pdf
+
+Should I buy a bare strut or the whole assembly?
+Compare a bare strut with a complete assembly and find out which parts the installer can reuse.
+pdf/11-Should-you-buy-a-bare-strut-or-a-complete-strut-assembly.pdf
+
+Wheel bearing, hub or knuckle: what am I paying for?
+Identify the affected wheel and compare what comes in each repair kit.
+pdf/12-Wheel-bearing-hub-or-loaded-knuckle-which-repair-do-you-need.pdf
+
+Which coolant should I buy, and does it need water?
+Find the required coolant and tell whether the jug needs water.
+pdf/13-How-to-choose-engine-coolant-and-read-the-mixing-instructions.pdf
+
+How do I choose automatic transmission fluid?
+Identify your transmission and match its fluid specification to the bottle or service quote.
+pdf/14-How-to-select-automatic-transmission-fluid.pdf
+
+Can one gear oil serve my gearbox and differential?
+Look up the gearbox and differential separately and read the exceptions in the lubricant table.
+pdf/15-Choosing-oil-for-a-manual-gearbox-and-differential.pdf
+
+What fluid goes in my transfer case?
+Identify the transfer case and copy its exact fluid specification before buying.
+pdf/16-How-to-buy-the-right-transfer-case-fluid.pdf
+
+Which air filter did the shop mean?
+Tell the engine and cabin filters apart and match the filter to its housing.
+pdf/17-Engine-air-filter-or-cabin-filter-which-one-are-you-buying.pdf
+
+What size tire do I ask for?
+Read the tire size, load index, and speed rating before you compare installed prices.
+pdf/18-How-to-read-a-tire-size-before-you-order.pdf
+
+Do my new wheels need pressure sensors?
+Find out how your vehicle monitors tire pressure and whether your wheels need electronic sensors.
+pdf/19-Do-your-new-wheels-need-tire-pressure-sensors.pdf
+
+Will these tire chains clear my car?
+Check tire size, permitted axle, and clearance before buying chains or cables.
+pdf/20-How-to-buy-snow-chains-or-cables-that-clear-your-car.pdf
+
+Do I need wiper rubber, a blade, or an arm?
+Identify the worn piece, measure the blade, and match the connector on the arm.
+pdf/21-How-to-choose-a-wiper-refill-blade-or-arm.pdf
+
+Which fuse belongs in this slot?
+Locate the correct fuse box and slot, then match the fuse shape and amp rating.
+pdf/22-How-to-buy-the-right-replacement-fuse.pdf
+
+Does my key remote need a battery or a new remote?
+Read the coin-cell code and test the remote before paying for a new key.
+pdf/23-How-to-tell-whether-a-key-fob-needs-a-battery-or-replacement.pdf
+
+Does my truck already have a trailer brake controller?
+Check the equipment on both the truck and the trailer before ordering a controller.
+pdf/24-Do-you-need-to-buy-a-trailer-brake-controller.pdf
+
+What exactly am I paying for in an A/C recharge?
+Read the underhood refrigerant label and see what an A/C shop includes in its quote.
+pdf/25-How-to-check-an-automotive-A-C-recharge-quote.pdf
+
+The computer says it fits. How do I check?
+Trace a factory part number to the exact replacement box when the counter says it fits.
+pdf/26-The-System-Says-It-Fits.pdf
