@@ -384,7 +384,7 @@ details p { max-width: 820px; margin: 0; padding: 0 0 1.3rem; color: var(--muted
       <div class="request-copy">
         <p class="eyebrow">Request service</p>
         <h2 id="request-title">Tell us what needs fixing.</h2>
-        <p>Complete the form and send the service request directly to All by Devoll. You can also call, text, or email us.</p>
+        <p>Complete the form to open a prepared email to All by Devoll, then tap Send. You can also call, text, or email us.</p>
         <div class="contact-note">
           <strong>Manistee County jobs</strong>
           <span>Mobile and arranged-location service</span>
@@ -393,12 +393,12 @@ details p { max-width: 820px; margin: 0; padding: 0 0 1.3rem; color: var(--muted
         </div>
       </div>
 
-      <form class="request-form" id="service-form" action="https://formsubmit.co/allbydevoll@gmail.com" method="POST">
+      <form class="request-form" id="service-form" action="mailto:allbydevoll@gmail.com" method="post" enctype="text/plain">
         <input type="hidden" name="_subject" value="New All by Devoll service request">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_next" value="https://allbydevoll.com/?submitted=true#request">
-        <p class="form-status" id="form-status" hidden>Your service request has been sent. All by Devoll will contact you using the callback number provided.</p>
+        <p class="form-status" id="form-status" role="status" aria-live="polite" hidden>Your email app should open with the request filled in. Tap Send in that app to submit it. If it does not open, call or text 231-655-9489 or email allbydevoll@gmail.com.</p>
         <div class="field-row">
           <label>Name<input name="name" autocomplete="name" required></label>
           <label>Best callback number<input name="phone" type="tel" autocomplete="tel" required></label>
@@ -473,6 +473,26 @@ siteNav?.querySelectorAll('a').forEach((link) => {
 });
 
 const formStatus = document.querySelector('#form-status');
+const serviceForm = document.querySelector('#service-form');
+serviceForm?.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const fields = new FormData(serviceForm);
+  const body = [
+    'ALL BY DEVOLL SERVICE REQUEST',
+    '',
+    `Name: ${fields.get('name')}`,
+    `Callback number: ${fields.get('phone')}`,
+    `City or township: ${fields.get('location')}`,
+    `Service requested: ${fields.get('service')}`,
+    `Vehicle / machine / equipment: ${fields.get('machine')}`,
+    `Mobility: ${fields.get('mobility')}`,
+    '',
+    'Problem description:',
+    String(fields.get('problem')).trim(),
+  ].join('\\n');
+  formStatus.hidden = false;
+  window.location.href = `mailto:allbydevoll@gmail.com?subject=${encodeURIComponent('New All by Devoll service request')}&body=${encodeURIComponent(body)}`;
+});
 if (new URLSearchParams(window.location.search).get('submitted') === 'true') {
   formStatus.hidden = false;
 }
