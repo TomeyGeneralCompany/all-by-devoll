@@ -489,7 +489,7 @@ serviceForm?.addEventListener('submit', (event) => {
     '',
     'Problem description:',
     String(fields.get('problem')).trim(),
-  ].join('\\n');
+  ].join('\n');
   formStatus.hidden = false;
   window.location.href = `mailto:allbydevoll@gmail.com?subject=${encodeURIComponent('New All by Devoll service request')}&body=${encodeURIComponent(body)}`;
 });
